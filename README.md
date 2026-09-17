@@ -83,3 +83,11 @@ An implementation of POSIX threads API designed for fuzzing and debugging of con
 
 ### [Tickloom](https://github.com/unmeshjoshi/tickloom)
 Tickloom is a lightweight Java framework for building deterministic, testable distributed systems.
+
+### [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)
+
+Record/replay at the seam you do not control. Everything else in this section gets determinism by owning the runtime the system runs on: MadSim and Turmoil replace scheduling and networking in Rust, Tickloom does the same for Java services, Unthread swaps out POSIX threads. That works when the nondeterminism is inside your own process boundary. It stops working when the nondeterminism is a remote service you cannot instrument, cannot re-seed and cannot reschedule — for an LLM-backed system, that is the model provider, and it is usually the largest source of nondeterminism in the stack.
+
+OrcaReplay treats that boundary as the seam. It sits as an HTTP proxy between the process and its provider and records the exchange byte-for-byte — requests, tool calls, responses, headers — into a local trace; the replay serves those exact bytes back, so the recorded run re-executes step by step with no provider contact and no model nondeterminism. A failure that could not be reproduced becomes a repeatable offline run. Checkpoints let you re-enter mid-run, `compare` diffs two executions, and a recording can be forked onto a different model to see where behaviour diverges.
+
+Node 20+ CLI (`npm i -g orcareplay`, installed binary `orca`), Apache-2.0. CI coverage against OpenAI Agents SDK, LangGraph, CrewAI, OpenHands, Aider, Vercel AI SDK / Mastra, goose, Agno, smolagents and others.
