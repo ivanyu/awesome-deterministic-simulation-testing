@@ -83,3 +83,6 @@ An implementation of POSIX threads API designed for fuzzing and debugging of con
 
 ### [Tickloom](https://github.com/unmeshjoshi/tickloom)
 Tickloom is a lightweight Java framework for building deterministic, testable distributed systems.
+
+### [unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission)
+Zero-dependency Python toolkit for deterministic offline replay and safety-envelope verification of industrial quadruped inspection missions (explicit reference clock, kinematic/geofence segment auditing, and fail-closed fault-injection traces).
