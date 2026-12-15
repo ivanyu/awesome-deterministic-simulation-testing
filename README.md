@@ -83,3 +83,6 @@ An implementation of POSIX threads API designed for fuzzing and debugging of con
 
 ### [Tickloom](https://github.com/unmeshjoshi/tickloom)
 Tickloom is a lightweight Java framework for building deterministic, testable distributed systems.
+
+### [seedloop](https://github.com/klimavojtech2002/seedloop)
+A deterministic simulation testing library for Python `asyncio`: a virtual clock, seeded network faults, and replay of a failing seed.
