@@ -83,3 +83,6 @@ An implementation of POSIX threads API designed for fuzzing and debugging of con
 
 ### [Tickloom](https://github.com/unmeshjoshi/tickloom)
 Tickloom is a lightweight Java framework for building deterministic, testable distributed systems.
+
+### [DurableStore](https://github.com/nazeeh111/DurableStore)
+Zero-dependency Rust embedded byte store with gated fault-injection crash-recovery testing and pre-recovery journal inspection (`peek`).
