@@ -83,3 +83,6 @@ An implementation of POSIX threads API designed for fuzzing and debugging of con
 
 ### [Tickloom](https://github.com/unmeshjoshi/tickloom)
 Tickloom is a lightweight Java framework for building deterministic, testable distributed systems.
+
+### [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench)
+Zero-dependency Rust deterministic neuro-symbolic safety envelope verifier and `xorshift64*` QUBO constraint benchmark harness with C-ABI FFI for reproducible robotics and multi-agent verification.
