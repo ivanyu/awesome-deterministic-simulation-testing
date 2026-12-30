@@ -83,3 +83,6 @@ An implementation of POSIX threads API designed for fuzzing and debugging of con
 
 ### [Tickloom](https://github.com/unmeshjoshi/tickloom)
 Tickloom is a lightweight Java framework for building deterministic, testable distributed systems.
+
+### [Reify](https://github.com/reify-engine/reify)
+Deterministic C++23 3D simulation and game engine (`0`-`libm` simulation math, frozen `208-byte` C ABI, `0-bit` `x86_64`/`ARM64` `state_chain_sha256` parity) with `.aei3` input-tape replay, invariant fuzzing, counterfactual state-fork diffing (`reify diff`, `reify fork-patch`, `reify explore`), and a `149 KB` (`47 KB` gzipped) browser WASM32 deterministic multiverse playground at [reify-engine.dev/play/](https://reify-engine.dev/play/).
